@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  height: 100vh;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 8px;
+  font-size: 1em;
+}
+nav .right {
+  display: flex;
+  align-items: center;
+}
+nav .right a {
+  color: #444;
+  padding: 5px 10px;
+  margin: 0px 5px;
+}
+nav .log-sub {
+  border: 1px solid #666;
+  padding: 5px 8px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+nav .log-sub i {
+  margin: 7px;
+  color: #444;
+}
+nav .log-sub a {
+  color: #444;
+  margin: 0px 10px;
+}
+.text1 {
+  position: absolute;
+  top: 30%;
+  right: 10%;
+  left: auto;
+  bottom: auto;
+  text-align: right;
+  color: rgb(255, 255, 255);
+}
+.product-card {
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin: 10px 15px;
+  border-radius: 6px;
+  padding: 12px 10px;
+  background-color: #fff;
+}
+.image-container {
+  position: relative;
+}
+
+.image-container img {
+  width: 60%;
+  height: auto;
+  border-radius: 5px;
+  display: block;
+  margin: 0 auto;
+}
+.carousel-image {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.badge.special-offer {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #e74c3c;
+  color: #fff;
+  padding: 4px 8px;
+  font-size: 0.9em;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.rating-stars {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #f1c40f;
+  font-size: 1.1em;
+}
+.product-title {
+  color: #333;
+  margin: 16px 10px 12px;
+  font-weight: 600;
+  font-size: 1.1em;
+  min-height: 48px;
+}
+.action-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 15px;
+}
+.price-tag {
+  color: #555;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-buttons button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #2ecc71;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9em;
+  transition: width 0.5s ease, background-color 0.3s ease;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 40px;
+  justify-content: center;
+}
+
+.action-buttons button span {
+  display: none;
+}
+
+.action-buttons button:hover {
+  width: 100px;
+  justify-content: space-around;
+  background-color: #27ae60;
+}
+
+.action-buttons button:hover span {
+  display: inline-block;
+}
+
+.action-buttons button i {
+  font-size: 1.1em;
+}
+
+.product-card .image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.product-card .product-title {
+  font-size: 0.95em;
+  margin: 10px 6px;
+  min-height: auto;
+}
+
+.product-card .price-tag {
+  font-size: 0.9em;
+}
+
+.section-header h2 {
+  margin: 25px;
+  font-size: 1.8em;
+  font-weight: 700;
+  color: #222;
+  border-bottom: 3px solid #222;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.product-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+.product-col {
+  flex: 1 1 23%;
+  max-width: 23%;
+  min-width: 220px;
+  margin: 10px;
+}
